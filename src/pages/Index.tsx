@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import LLMDocumentProcessor from "@/components/LLMDocumentProcessor";
 
 const Index = () => {
@@ -10,6 +11,9 @@ const Index = () => {
           </h1>
           <p className="mt-3 text-lg text-muted-foreground">
             Upload TXT, DOCX, or CSV policies and ask natural-language questions to get coverage decisions with justifications.
+          </p>
+          <p className="mt-2 text-sm">
+            Need access? <Link to="/auth" className="underline">Login or sign up</Link>.
           </p>
         </div>
       </header>
