@@ -1,13 +1,22 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import LLMDocumentProcessor from "@/components/LLMDocumentProcessor";
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <main className="min-h-screen bg-background">
+      <header className="container py-12 md:py-16">
+        <div className="mx-auto max-w-3xl text-center">
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
+            AI Insurance Document Processor
+          </h1>
+          <p className="mt-3 text-lg text-muted-foreground">
+            Upload TXT, DOCX, or CSV policies and ask natural-language questions to get coverage decisions with justifications.
+          </p>
+        </div>
+      </header>
+      <section className="container pb-16">
+        <LLMDocumentProcessor />
+      </section>
+    </main>
   );
 };
 
